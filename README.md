@@ -1,18 +1,30 @@
 
-## Protein–Ligand Minimum Distance Analysis
+---
 
-Minimum protein–ligand interatomic distances were calculated using the GROMACS `gmx mindist` utility during 500 ns molecular dynamics simulations.
+## Tyr656–Ligand Distance Analysis
 
-The analysis evaluates the closest atomic contacts between the protein and ligand groups across three molecular systems:
+### Distance between Tyrosine 656 and Ligands
 
-- Cognate
+The distance between the Tyr656 residue and the ligand was analysed across three molecular systems during 500 ns molecular dynamics simulations.
+
+The analysis compares the distance profiles of:
+
+- Cognate ligand
 - Homogentisic acid
 - DHBA
 
-The minimum distance was plotted against simulation time to investigate changes in protein–ligand proximity throughout the simulations.
+The distance measurements were obtained from GROMACS XVG output files and visualized using Python (NumPy and Matplotlib).
+
+![Tyr656 Ligand Distance](Distancetyr656.png)
 
 **X-axis:** Time (ns)
 
-**Y-axis:** Minimum protein–ligand distance (nm)
+**Y-axis:** Distance (nm)
 
-**Software:** GROMACS and Python (NumPy, Matplotlib)
+**Residue analysed:** Tyr656
+
+**Simulation duration:** 500 ns
+
+### Objective
+
+To investigate changes in the spatial distance between Tyr656 and the respective ligands throughout the molecular dynamics simulations.
