@@ -15,7 +15,7 @@ The analysis compares the distance profiles of:
 
 The distance measurements were obtained from GROMACS XVG output files and visualized using Python (NumPy and Matplotlib).
 
-![Tyr656 Ligand Distance](Distancetyr656.png)
+![Tyr656 Ligand Distance](distancetyr656.png)
 
 **X-axis:** Time (ns)
 
